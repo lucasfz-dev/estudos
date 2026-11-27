@@ -1,0 +1,14 @@
+pwd - mostra onde eu estou
+ls - lista o que tem na pasta
+cd nome - entra na pasta
+cd .. - volta uma pasta
+mkdir nome - cria uma pasta
+touch arquivo.txt - cria um arquivo vazio
+echo texto > arquivo.txt - escreve texto no arquivo e apaga o que havia antes
+echo texto >> arquivo.txt - escreve no fim, sem alterar o que já havia.
+cat arquivo.txt - mostra o conteúdo do arquivo
+clear - limpa a tela
+rmdir nome - apaga a pasta vazia
+mv origem destino - move o arquivo de lugar
+rm -r nome - apaga pasta com coisas dentro
+mv velho.txt novo.txt - renomeia o arquivo
