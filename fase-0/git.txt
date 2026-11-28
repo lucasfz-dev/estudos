@@ -2,20 +2,20 @@ comandos do git que aprendi hoje
 git add : Escolhe o que entra na próxima versão. (staging area / sala de espera)
 git commit : Salva a versão no histórico.
 git push : Manda pra nuvem.
-git status : mostra a situação do repositório, commits, branch e etc.
+git status : Mostra quais arquivos mudaram, quais estão no staging e quais o Git não está acompanhando
 git init : inicia um repositório vazio.
 ls -a : mostra os arquivos escondidos
-code README.md : cria um arquivo read-me vazio.
+code arquivo : abre ou cria um arquivo vazio.
 git add nome : adiciona o documento
 git add . : adiciona tudo na pasta
 git commit -m "Adiciona README e anotações da fase 0"
 Uma boa mensagem de commit diz o que mudou, de preferência começando com um verbo: 
 “Adiciona”, “Corrige”, “Remove”. Evite coisas como “ajustes” ou “aaaa”.
-git log —oneline : mostra o histórico
+git log --oneline : mostra o histórico
 git remote add origin https://github.com/SEU-USUARIO/estudos.git : adiciona o repositório
 git push -u origin main : primeiro push
-git rm --cached arquivo.md : remove um arquivo do git 
+git rm --cached arquivo.md : remove um arquivo do git mas o mantém no pc 
 git add .gitignore : adiciona um arquivo que diz o que o git deve ignorar 
 git commit --amend -m "Adiciona README e anotações da fase 0" : troca o ultimo commit por um novo 
 git push --force : força o git a substituir e ficar com a minha versão. 
-git log --oneline --name-status : mostra o status do repositório 
+git log --oneline --name-status : mostra o histórico com os arquivos que mudaram em cada commit
