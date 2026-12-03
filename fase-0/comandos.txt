@@ -12,4 +12,4 @@ rmdir nome - apaga a pasta vazia
 mv origem destino - move o arquivo de lugar
 rm -r nome - apaga pasta com coisas dentro
 mv velho.txt novo.txt - renomeia o arquivo
-echo -e ntexto >> arquivo : dá enter e digita na proxima linha do arquivo caso a quebra na ultima linha não esteja ativada automaticamente.
+echo -e "\ntexto" >> arquivo : dá enter e digita na proxima linha do arquivo caso a quebra na ultima linha não esteja ativada automaticamente.
