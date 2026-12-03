@@ -18,4 +18,5 @@ git rm --cached arquivo.md : remove um arquivo do git mas o mantém no pc
 git add .gitignore : adiciona um arquivo que diz o que o git deve ignorar 
 git commit --amend -m "Adiciona README e anotações da fase 0" : troca o ultimo commit por um novo 
 git push --force : força o git a substituir e ficar com a minha versão. 
-git log --oneline --name-status : mostra o histórico com os arquivos que mudaram em cada commitgit switch -c nome : cria uma branch e troca para ela automaticamente
+git log --oneline --name-status : mostra o histórico com os arquivos que mudaram em cada commit
+git switch -c nome : cria uma branch e muda para ela automaticamente
